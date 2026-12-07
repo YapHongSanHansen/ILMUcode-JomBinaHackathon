@@ -1,8 +1,8 @@
-# ILMUcode-JomBinaHackathon
+# Bila-Bila Makan
 
 > **Keep the Malaysian food you love.** ILMU helps you find a fasting routine that fits your life and track how your waist changes over time.
 
-A progressive web app built for the [ILMU hackathon](https://hackathon.ilmu.ai/competitions/2).
+Bila-Bila Makan is a progressive web app built for the [ILMU hackathon](https://hackathon.ilmu.ai/competitions/2).
 
 ## The problem
 
