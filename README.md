@@ -74,15 +74,20 @@ Record your waist measurement over time to see how it changes.
 
 The app uses ILMU models through ILMU's Anthropic-compatible API.
 
-| Setting | Value |
+| Feature | ILMU model |
 | --- | --- |
-| Base URL | `https://api.ilmu.ai/anthropic` |
-| Main model | `ilmu-glm-5.3` |
-| Small, fast model | `ilmu-mini-v3.3` |
+| Conversation and calorie ranges | `ilmu-glm-5.3` |
+| Reading the plate photo | `ilmu-vision-v1.3` |
+| Voice input (speech to text) | `ilmu-asr-v4.2` |
+
+The fasting routine and the body estimates are calculated in code, so they are repeatable and do not depend on the AI.
 
 ## Status
 
-Early development. This README describes the planned demo flow; setup and run instructions will be added once the app is scaffolded.
+| Part | State |
+| --- | --- |
+| Backend API | Working and tested. See [backend/README.md](backend/README.md) for setup and the API reference. |
+| PWA front end | Not started |
 
 ## Health disclaimer
 
