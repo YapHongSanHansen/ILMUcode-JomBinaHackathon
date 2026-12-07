@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Bila-Bila Makan: a plate that is also a clock. The orange arc is the eating window; fork and spoon are the hands. -->
+  <rect width="512" height="512" fill="#1c1c1c"/>
+  <circle cx="256" cy="256" r="178" fill="#f6f4ea"/>
+  <circle cx="256" cy="256" r="132" fill="none" stroke="#1c1c1c" stroke-opacity="0.12" stroke-width="6"/>
+  <path d="M256 78 A178 178 0 0 1 410.2 345" fill="none" stroke="#d9772b" stroke-width="30" stroke-linecap="butt"/>
+  <g fill="none" stroke="#1c1c1c" stroke-linecap="round" stroke-linejoin="round">
+    <!-- fork, pointing to 12 -->
+    <path d="M256 268 V150" stroke-width="16"/>
+    <path d="M232 112 v38 a24 24 0 0 0 48 0 v-38 M256 112 v40" stroke-width="12"/>
+    <!-- spoon, pointing to 4 -->
+    <path d="M262 262 L338 306" stroke-width="16"/>
+    <ellipse cx="364" cy="321" rx="30" ry="20" transform="rotate(30 364 321)" fill="#1c1c1c" stroke="none"/>
+  </g>
+  <circle cx="256" cy="262" r="14" fill="#d9772b"/>
+</svg>

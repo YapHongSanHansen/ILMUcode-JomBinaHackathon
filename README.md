@@ -87,7 +87,7 @@ The fasting routine and the body estimates are calculated in code, so they are r
 | Part | State |
 | --- | --- |
 | Backend API | Working and tested. See [backend/README.md](backend/README.md) for setup and the API reference. |
-| PWA front end | Not started |
+| PWA front end | Working. See [frontend/README.md](frontend/README.md) to run it. |
 
 ## Health disclaimer
 
