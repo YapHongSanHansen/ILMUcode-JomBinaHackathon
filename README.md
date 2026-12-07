@@ -51,11 +51,22 @@ A conversation page where you can chat with the AI in two ways:
 
 A calendar where you log your eating habits for the first week. Based on what you record, ILMU tells you when to eat and when to fast.
 
-### 6. Plan around the meals that matter
+### 6. Snap your plate for a calorie estimate
+
+A guided camera helps you take a photo that ILMU can estimate from reliably.
+
+- **Framing guide:** the camera shows a circular outline with the instruction "Take the photo from directly above and keep the entire plate inside the circle."
+- **Photo check:** ILMU only estimates from a clear photo with the full plate visible. If an edge of the plate is cut off or the photo is blurry, ILMU tells you exactly what to fix before you retake it.
+- **Plate size:** enter the plate diameter in centimetres, or tap "I don't know".
+  - If you give the diameter, ILMU uses it as a scale reference for portion size.
+  - If you don't know it, ILMU asks one quick portion question instead, such as "How many scoops of rice?"
+- **Result:** shown as an estimated calorie range, not a single number.
+
+### 7. Plan around the meals that matter
 
 Plan ahead by telling ILMU which meals you want to keep. ILMU builds the fasting routine around them, not the other way round.
 
-### 7. Track your waist
+### 8. Track your waist
 
 Record your waist measurement over time to see how it changes.
 
@@ -75,6 +86,6 @@ Early development. This README describes the planned demo flow; setup and run in
 
 ## Health disclaimer
 
-ILMU is a lifestyle planning tool, not a medical device, and does not give medical advice. Body shape and waist figures are estimates based on the details you enter, not measurements.
+ILMU is a lifestyle planning tool, not a medical device, and does not give medical advice. Body shape and waist figures are estimates based on the details you enter, not measurements. Calorie ranges are estimates from a photo, not a nutritional analysis.
 
 Fasting is not suitable for everyone. Speak to a doctor before starting if you are pregnant or breastfeeding, under 18, have diabetes or another medical condition, take regular medication, or have a history of disordered eating.
