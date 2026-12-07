@@ -24,7 +24,7 @@ export function MealRail({ items }: { items: MenuItem[] }) {
   const [open, setOpen] = useState<MenuItem | null>(null);
   return (
     <>
-      <div className="-mx-5 flex snap-x snap-mandatory gap-2.5 overflow-x-auto no-scrollbar px-5 pb-1">
+      <div className="-mx-5 flex snap-x snap-mandatory scroll-px-5 gap-2.5 overflow-x-auto overscroll-x-contain no-scrollbar px-5 pb-1">
         {items.map((item, i) => (
           <button
             key={item.id}
