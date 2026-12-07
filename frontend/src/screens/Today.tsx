@@ -443,7 +443,6 @@ function NowDial({ plan, fetchedAt, onExpired }: { plan: PlanView; fetchedAt: nu
   const r = 112;
   const c = 2 * Math.PI * r;
   const color = eating ? "var(--chart-1)" : "var(--chart-3)";
-  const headAngle = progress * 2 * Math.PI - Math.PI / 2;
 
   return (
     <div className="relative mx-auto flex aspect-square w-full max-w-[300px] items-center justify-center">
@@ -482,10 +481,18 @@ function NowDial({ plan, fetchedAt, onExpired }: { plan: PlanView; fetchedAt: nu
             style={{ transition: "stroke-dasharray 1.4s cubic-bezier(0.2, 0.9, 0.3, 1)" }}
           />
         </g>
-        {/* arc head with a pulse */}
-        <g style={{ transition: "transform 1.4s cubic-bezier(0.2, 0.9, 0.3, 1)", transform: `translate(${130 + Math.cos(headAngle) * r}px, ${130 + Math.sin(headAngle) * r}px)` }}>
-          <circle r="9" fill={color} opacity="0.3" className="origin-center animate-[ripple-sm_2.2s_cubic-bezier(0.2,0.6,0.3,1)_infinite] [transform-box:fill-box]" />
-          <circle r="7" fill={color} stroke="var(--background)" strokeWidth="3" />
+        {/* Arc head: sits at 12 o'clock and rotates about the centre with the same timing as the arc,
+            so it travels along the ring instead of cutting across it. */}
+        <g
+          style={{
+            transformBox: "view-box",
+            transformOrigin: "130px 130px",
+            transform: `rotate(${progress * 360}deg)`,
+            transition: "transform 1.4s cubic-bezier(0.2, 0.9, 0.3, 1)",
+          }}
+        >
+          <circle cx="130" cy={130 - r} r="9" fill={color} opacity="0.3" className="origin-center animate-[ripple-sm_2.2s_cubic-bezier(0.2,0.6,0.3,1)_infinite] [transform-box:fill-box]" />
+          <circle cx="130" cy={130 - r} r="7" fill={color} stroke="var(--background)" strokeWidth="3" />
         </g>
       </svg>
       <div className="relative text-center">
